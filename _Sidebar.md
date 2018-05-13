@@ -1,2 +1,2 @@
-* English
-* Français
+# English
+# Français
